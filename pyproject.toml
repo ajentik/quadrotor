@@ -1,0 +1,47 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "quadrotor"
+version = "0.1.0"
+description = "Blockwise SO(4) quaternion rotation for weight quantization"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.12"
+authors = [{ name = "Volodymyr Ajentik", email = "vie@ajentik.ai" }]
+dependencies = [
+    "torch>=2.6",
+    "numpy>=2.0",
+    "safetensors>=0.5",
+    "huggingface_hub>=0.27",
+    "transformers>=4.50",
+]
+
+[project.optional-dependencies]
+benchmarks = [
+    "datasets>=3.0",
+    "evaluate>=0.4",
+]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.15",
+]
+
+[project.scripts]
+quadrotor-quantize = "quadrotor.weight_quantize:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/quadrotor"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+ignore = ["E501"]
