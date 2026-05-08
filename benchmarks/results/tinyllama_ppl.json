@@ -1,0 +1,8 @@
+{
+  "model_id": "TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+  "ppl": {
+    "bf16": 7.972210884094238,
+    "affine_4bit": 8.522961616516113,
+    "quadrotor_full_4bit": 8.566017150878906
+  }
+}

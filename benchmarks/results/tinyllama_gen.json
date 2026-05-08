@@ -1,0 +1,47 @@
+{
+  "model_id": "TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+  "samples": {
+    "bf16": [
+      {
+        "prompt": "The capital of France is",
+        "completion": " Paris.\n\n2. B. The capital of Germany is Berlin.\n\n3. C. The capital of the United States is Washington, D.C.\n\n4. A. The capital of Canada is Ottawa.\n\n5. D. The capital of Australia is Canberra.\n"
+      },
+      {
+        "prompt": "Once upon a time, in a small village,",
+        "completion": " there lived a young girl named Lily. She was a kind and gentle soul, always looking for ways to help others. One day, while walking through the woods, she stumbled upon a hidden cave. Inside, she found a beautiful crystal that glowed with a soft blue light. She held the cry"
+      },
+      {
+        "prompt": "User: How do I bake a sourdough loaf?\nAssistant:",
+        "completion": " To bake a sourdough loaf, follow these steps:\n\n1. Start with a starter:\n- Make a sourdough starter by adding 1 cup of flour to 1 cup of water and letting it sit for 24 hours.\n- Stir the starter"
+      }
+    ],
+    "affine_4bit": [
+      {
+        "prompt": "The capital of France is",
+        "completion": " Paris. Paris is the capital of France. Paris is the capital of France. Paris is the capital of France. Paris is the capital of France. Paris is the capital of France. Paris is the capital of France. Paris is the capital of France. Paris is the capital of France. Paris is the capital of France"
+      },
+      {
+        "prompt": "Once upon a time, in a small village,",
+        "completion": " there lived a young woman named Lily. She was a kind and gentle soul, always ready to lend a helping hand to anyone in need. Lily was a skilled healer, and her gift for healing had been passed down from generation to generation. Her parents had taught her everything they knew about he"
+      },
+      {
+        "prompt": "User: How do I bake a sourdough loaf?\nAssistant:",
+        "completion": " To bake a sourdough loaf, follow these steps:\n\n1. Preheat your oven to 375\u00b0F (190\u00b0C).\n2. In a large mixing bowl, combine 1 1/2 cups of all-purpose flour"
+      }
+    ],
+    "quadrotor_full_4bit": [
+      {
+        "prompt": "The capital of France is",
+        "completion": " Paris. The capital of France is Paris. The capital of France is Paris. The capital of France is Paris. The capital of France is Paris. The capital of France is Paris. The capital of France is Paris. The capital of France is Paris. The capital of France is Paris. The capital of France is Paris"
+      },
+      {
+        "prompt": "Once upon a time, in a small village,",
+        "completion": " there lived a young girl named Lily. She was a kind and gentle soul, always ready to help anyone in need. Lily's parents were hardworking farmers, and they had always taught her the importance of hard work and perseverance. Lily's childhood was filled with the sounds"
+      },
+      {
+        "prompt": "User: How do I bake a sourdough loaf?\nAssistant:",
+        "completion": " To bake a sourdough loaf, you'll need a mixer, a large mixing bowl, a wooden spoon, a mixing spoon, a spatula, a baking sheet, a baking stone, a rack, a thermometer, a water bath, and a d"
+      }
+    ]
+  }
+}

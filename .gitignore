@@ -8,9 +8,8 @@ __pycache__/
 build/
 dist/
 
-# Local model artifacts and benchmark outputs
+# Local model artifacts (output of weight_quantize CLI — too big for git)
 out/
-benchmarks/results/
 *.safetensors
 
 # Editor / OS
