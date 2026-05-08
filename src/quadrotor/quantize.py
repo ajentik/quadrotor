@@ -67,7 +67,7 @@ def encode_tensor(
     direction, rho = _split_norms(x.to(torch.float32), cfg.group_size)
     quats = sample_haar_quaternions(
         seed=seed, n_blocks=cfg.group_size // 4, n_quats_per_block=2,
-    )
+    ).to(direction.device)
     # The block transform applies the same per-block (q_L, q_R) to every group.
     # Reshape direction so each group is rotated by the same 16-block pattern.
     leading = direction.shape[:-1]
@@ -87,7 +87,7 @@ def decode_tensor(e: EncodedTensor, cfg: QuadRotorConfig, seed: int) -> torch.Te
     )
     quats = sample_haar_quaternions(
         seed=seed, n_blocks=cfg.group_size // 4, n_quats_per_block=2,
-    )
+    ).to(rotated.device)
     leading = rotated.shape[:-1]
     n_groups = rotated.shape[-1] // cfg.group_size
     grouped_rotated = rotated.reshape(*leading, n_groups, cfg.group_size)
