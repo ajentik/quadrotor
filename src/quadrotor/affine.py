@@ -16,7 +16,10 @@ def affine_quantize_groupwise(
     """Per-group affine quantize. Last dim of x must be a multiple of group_size.
 
     Returns (q, scales, biases):
-      q: int32 of same shape as x; codes in [0, 2^bits - 1]
+      q: uint8 of same shape as x; codes in [0, 2^bits - 1].
+         Stored unpacked (1 code per byte) — bit-packing to nibbles is
+         a future optimization; uint8 already gives a 4x reduction over
+         the int32 we'd default to from torch.round.
       scales: float32, (..., n_groups, 1) per-group scale
       biases: float32, (..., n_groups, 1) per-group bias (== group min)
     """
@@ -31,7 +34,7 @@ def affine_quantize_groupwise(
     g_max = grouped.amax(dim=-1, keepdim=True)
     scales = (g_max - g_min).clamp(min=1e-8) / levels
     biases = g_min
-    q = torch.round((grouped - biases) / scales).clamp(0, levels).to(torch.int32)
+    q = torch.round((grouped - biases) / scales).clamp(0, levels).to(torch.uint8)
     return (
         q.reshape(*leading, -1),
         scales.squeeze(-1).to(torch.float32),

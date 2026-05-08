@@ -17,7 +17,7 @@ def test_affine_4bit_quantized_dtype_and_range():
     torch.manual_seed(1)
     x = torch.randn(2, 64)
     q, scales, biases = affine_quantize_groupwise(x, bits=4, group_size=64)
-    assert q.dtype == torch.int32
+    assert q.dtype == torch.uint8
     assert q.min() >= 0
     assert q.max() <= 15
 

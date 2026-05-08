@@ -31,7 +31,7 @@ class QuadRotorConfig:
 
 @dataclass
 class EncodedTensor:
-    quantized: torch.Tensor   # int32, shape == input shape
+    quantized: torch.Tensor   # uint8 (one code per byte; bit-packing TBD), shape == input shape
     scales: torch.Tensor      # float32, (*leading, n_groups)
     biases: torch.Tensor      # float32, (*leading, n_groups)
     rho: torch.Tensor         # float32, (*leading, n_groups)

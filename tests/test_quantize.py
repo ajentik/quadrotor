@@ -41,7 +41,7 @@ def test_encoded_tensor_payload_fields():
     torch.manual_seed(3)
     x = torch.randn(2, 64)
     e = encode_tensor(x, cfg, seed=0)
-    assert e.quantized.dtype == torch.int32
+    assert e.quantized.dtype == torch.uint8
     assert e.scales.dtype == torch.float32
     assert e.biases.dtype == torch.float32
     assert e.rho.dtype == torch.float32
