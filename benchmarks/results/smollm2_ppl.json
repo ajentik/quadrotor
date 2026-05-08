@@ -1,0 +1,8 @@
+{
+  "model_id": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+  "ppl": {
+    "bf16": 8.939092636108398,
+    "affine_4bit": 11.013389587402344,
+    "quadrotor_full_4bit": 11.019685745239258
+  }
+}

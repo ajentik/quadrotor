@@ -1,0 +1,47 @@
+{
+  "model_id": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+  "samples": {
+    "bf16": [
+      {
+        "prompt": "The capital of France is",
+        "completion": " Paris."
+      },
+      {
+        "prompt": "Once upon a time, in a small village,",
+        "completion": " there lived a young girl named Lily. She was a curious and adventurous soul, always eager to explore the world around her. One day, while wandering through the forest, she stumbled upon a hidden clearing. In the center of the clearing stood an enormous tree, its trunk twisted and gnarled with age. The tree"
+      },
+      {
+        "prompt": "User: How do I bake a sourdough loaf?\nAssistant:",
+        "completion": " Baking a sourdough loaf is a process that requires patience and attention to detail. Here's a step-by-step guide to help you get started:\n\nIngredients:\n- 1 cup of sourdough starter\n- 1.5 cups of warm water\n- 5 cups of bread flour\n-"
+      }
+    ],
+    "affine_4bit": [
+      {
+        "prompt": "The capital of France is",
+        "completion": " Paris. The French Revolution began in 1789, and the first shots of the American Revolution were fired in 1775. The first European war of the 20th century began in 1914, and the first African war of the 20th century began in "
+      },
+      {
+        "prompt": "Once upon a time, in a small village,",
+        "completion": " there lived a young girl named Lily who had a magical paintbrush that brought her paintings to life. The villagers would often watch in awe as the paintings would change and evolve, bringing joy and wonder to their lives.\n\nOne day, a wicked sorcerer came to the village and cast a spell that made all"
+      },
+      {
+        "prompt": "User: How do I bake a sourdough loaf?\nAssistant:",
+        "completion": " Baking a sourdough loaf is a process that requires patience, attention to detail, and a deep understanding of the natural processes that occur in the dough. It's a journey that requires time, effort, and a willingness to learn and experiment.\n\nFirst, you need to develop a sourdough starter, which is a"
+      }
+    ],
+    "quadrotor_full_4bit": [
+      {
+        "prompt": "The capital of France is",
+        "completion": " Paris.\nThe capital of France is Paris.\nThe capital of France is Paris.\nThe capital of France is Paris.\nThe capital of France is Paris.\nThe capital of France is Paris.\nThe capital of France is Paris.\nThe capital of France is Paris.\nThe capital of France is"
+      },
+      {
+        "prompt": "Once upon a time, in a small village,",
+        "completion": " there lived a young girl named Lily. She was a curious and adventurous soul, with a heart full of wonder and a mind full of questions. Lily loved to explore the woods, collecting leaves and pinecones, and watching the animals that lived there.\n\nOne day, while wandering through the forest, Lily stumbled"
+      },
+      {
+        "prompt": "User: How do I bake a sourdough loaf?\nAssistant:",
+        "completion": " Baking a sourdough loaf is a process that requires patience, practice, and a bit of elbow grease. It's a traditional process that's been passed down through generations of bakers, and it's a bit of an art form.\n\nFirst, you'll need to make your own sourdough starter. This is"
+      }
+    ]
+  }
+}
