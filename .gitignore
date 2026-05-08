@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+build/
+dist/
+
+# Local model artifacts and benchmark outputs
+out/
+benchmarks/results/
+*.safetensors
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+
+# Claude Code runtime
+.claude/
